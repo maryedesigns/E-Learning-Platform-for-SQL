@@ -8,7 +8,7 @@ namespace E_LearningProject.Interface
     {
         private readonly string _smtpServer = "smtp.example.com"; // SMTP server
         private readonly int _smtpPort = 587; // SMTP port
-        private readonly string _smtpUsername = "mary.erhieyovwe4christ@gmail.com"; // Your email username
+        private readonly string _smtpUsername = "m@gmail.com"; // Your email username
         private readonly string _smtpPassword = "Pa$$w0rd"; // Your email password
 
         public async Task SendEmailAsync(string email, string subject, string message)
